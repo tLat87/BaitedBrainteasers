@@ -1,97 +1,138 @@
-This is a new [**React Native**](https://reactnative.dev) project, bootstrapped using [`@react-native-community/cli`](https://github.com/react-native-community/cli).
+# Baited Fishin' Brainteasers 🎣
 
-# Getting Started
+A fishing-world puzzle game that pairs calm focus with quick sessions. Cast into short trips of riddles and surface each answer letter by letter.
 
-> **Note**: Make sure you have completed the [Set Up Your Environment](https://reactnative.dev/docs/set-up-your-environment) guide before proceeding.
+## Game Features
 
-## Step 1: Start Metro
+### Main Game Mode
+- **Riddle Solving**: Early stages start with three riddles per level
+- **Progressive Difficulty**: Every two levels, another riddle is added
+- **Fair Hints**: Reveal a single random letter or unveil the entire word
+- **Point System**: Clear levels to receive points and unlock backgrounds
 
-First, you will need to run **Metro**, the JavaScript build tool for React Native.
+### Arcade Mode
+- **Assignment Chain**: Catch assigned fish without mistakes
+- **Progressive Challenges**: Complete one assignment to get the next
+- **Quick Sessions**: Perfect for short gaming sessions
 
-To start the Metro dev server, run the following command from the root of your React Native project:
+### Customization
+- **Background Themes**: Unlock new underwater backgrounds
+- **Settings**: Customize audio, notifications, and haptic feedback
+- **Progress Tracking**: Save your progress and achievements
 
-```sh
-# Using npm
-npm start
+## Screens
 
-# OR using Yarn
-yarn start
+1. **Loader Screen** - App initialization with animated logo
+2. **Onboarding** - Introduction to game features
+3. **Home Screen** - Main menu with navigation to different modes
+4. **Levels Screen** - Level selection with progression tracking
+5. **Riddle Game** - Interactive riddle solving with keyboard input
+6. **Arcade Mode** - Assignment selection and game mode
+7. **Arcade Game** - Fishing gameplay with fish catching mechanics
+8. **Shop Screen** - Background selection and purchase system
+9. **Settings Screen** - Game configuration and preferences
+10. **About Screen** - Game information and credits
+
+## Technical Features
+
+- **React Native** with TypeScript
+- **Navigation** using React Navigation
+- **State Management** with Context API
+- **Local Storage** with AsyncStorage
+- **Responsive Design** for different screen sizes
+- **Underwater Theme** with gradient backgrounds and marine elements
+
+## Getting Started
+
+### Prerequisites
+
+- Node.js (v18 or higher)
+- React Native CLI
+- Android Studio (for Android development)
+- Xcode (for iOS development)
+
+### Installation
+
+1. Clone the repository
+2. Install dependencies:
+   ```bash
+   npm install
+   ```
+
+3. For iOS:
+   ```bash
+   cd ios && pod install && cd ..
+   ```
+
+4. Run the application:
+   ```bash
+   # For Android
+   npm run android
+   
+   # For iOS
+   npm run ios
+   ```
+
+## Project Structure
+
+```
+src/
+├── navigation/          # Navigation configuration
+├── screens/            # All game screens
+├── context/           # Game state management
+├── utils/             # Game data and storage utilities
+└── components/        # Reusable components (if needed)
 ```
 
-## Step 2: Build and run your app
+## Game Data
 
-With Metro running, open a new terminal window/pane from the root of your React Native project, and use one of the following commands to build and run your Android or iOS app:
+The game includes:
+- 10+ fishing and ocean-themed riddles
+- Multiple fish types for arcade mode
+- 5+ unlockable background themes
+- Progressive level system
+- Point-based progression
 
-### Android
+## Customization
 
-```sh
-# Using npm
-npm run android
+### Adding New Riddles
+Edit `src/utils/gameData.ts` to add new riddles to the `RIDDLES` array.
 
-# OR using Yarn
-yarn android
-```
+### Adding New Backgrounds
+Add new background objects to the `BACKGROUNDS` array in `src/utils/gameData.ts`.
 
-### iOS
+### Modifying Game Settings
+Update `GAME_CONFIG` in `src/utils/gameData.ts` to adjust game parameters.
 
-For iOS, remember to install CocoaPods dependencies (this only needs to be run on first clone or after updating native deps).
+## Available Scripts
 
-The first time you create a new project, run the Ruby bundler to install CocoaPods itself:
+- `npm start` - Start the Metro bundler
+- `npm run android` - Run on Android device/emulator
+- `npm run ios` - Run on iOS device/simulator
+- `npm test` - Run tests
+- `npm run lint` - Run ESLint
 
-```sh
-bundle install
-```
+## Image Placeholders
 
-Then, and every time you update your native dependencies, run:
+The app uses placeholder paths for images. Replace these with actual image paths:
+- `PLACEHOLDER_LOGO_PATH`
+- `PLACEHOLDER_ONBOARDING_*_PATH`
+- `PLACEHOLDER_*_BACKGROUND_PATH`
+- `PLACEHOLDER_CHARACTER_PATH`
+- And other placeholder paths throughout the code
 
-```sh
-bundle exec pod install
-```
+## Troubleshooting
 
-For more information, please visit [CocoaPods Getting Started guide](https://guides.cocoapods.org/using/getting-started.html).
+If you're having issues getting the above steps to work, see the [React Native Troubleshooting](https://reactnative.dev/docs/troubleshooting) page.
 
-```sh
-# Using npm
-npm run ios
-
-# OR using Yarn
-yarn ios
-```
-
-If everything is set up correctly, you should see your new app running in the Android Emulator, iOS Simulator, or your connected device.
-
-This is one way to run your app — you can also build it directly from Android Studio or Xcode.
-
-## Step 3: Modify your app
-
-Now that you have successfully run the app, let's make changes!
-
-Open `App.tsx` in your text editor of choice and make some changes. When you save, your app will automatically update and reflect these changes — this is powered by [Fast Refresh](https://reactnative.dev/docs/fast-refresh).
-
-When you want to forcefully reload, for example to reset the state of your app, you can perform a full reload:
-
-- **Android**: Press the <kbd>R</kbd> key twice or select **"Reload"** from the **Dev Menu**, accessed via <kbd>Ctrl</kbd> + <kbd>M</kbd> (Windows/Linux) or <kbd>Cmd ⌘</kbd> + <kbd>M</kbd> (macOS).
-- **iOS**: Press <kbd>R</kbd> in iOS Simulator.
-
-## Congratulations! :tada:
-
-You've successfully run and modified your React Native App. :partying_face:
-
-### Now what?
-
-- If you want to add this new React Native code to an existing application, check out the [Integration guide](https://reactnative.dev/docs/integration-with-existing-apps).
-- If you're curious to learn more about React Native, check out the [docs](https://reactnative.dev/docs/getting-started).
-
-# Troubleshooting
-
-If you're having issues getting the above steps to work, see the [Troubleshooting](https://reactnative.dev/docs/troubleshooting) page.
-
-# Learn More
+## Learn More
 
 To learn more about React Native, take a look at the following resources:
 
 - [React Native Website](https://reactnative.dev) - learn more about React Native.
 - [Getting Started](https://reactnative.dev/docs/environment-setup) - an **overview** of React Native and how setup your environment.
 - [Learn the Basics](https://reactnative.dev/docs/getting-started) - a **guided tour** of the React Native **basics**.
-- [Blog](https://reactnative.dev/blog) - read the latest official React Native **Blog** posts.
-- [`@facebook/react-native`](https://github.com/facebook/react-native) - the Open Source; GitHub **repository** for React Native.
+
+## License
+
+© 2024 Baited Fishin' Brainteasers. All rights reserved.
